@@ -1,0 +1,43 @@
+import dotenv from "dotenv";
+
+dotenv.config();
+
+if (!process.env.MONGO_URI) {
+  throw new error("Mongo_Uri is not defined");
+}
+
+if (!process.env.JWT_SECRET) {
+  throw new error("JWT_SECRET is not defined");
+}
+
+if (!process.env.EMAIL_USER) {
+  throw new error("EMAIL_USER is not defined");
+}
+
+if (!process.env.EMAIL_PASS) {
+  throw new error("EMAIL_PASS is not defined");
+}
+
+if (!process.env.CLOUDINARY_CLOUD_NAME) {
+  throw new error("CLOUDINARY_CLOUD_NAME is not defined");
+}
+
+if (!process.env.CLOUDINARY_API_KEY) {
+  throw new error("CLOUDINARY_API_KEY is not defined");
+}
+
+if (!process.env.CLOUDINARY_API_SECRET) {
+  throw new error("CLOUDINARY_API_SECRET is not defined");
+}
+
+const config = {
+  MONGO_URI: process.env.MONGO_URI,
+  JWT_SECRET: process.env.JWT_SECRET,
+  EMAIL_USER: process.env.EMAIL_USER,
+  EMAIL_PASS: process.env.EMAIL_PASS,
+  CLOUDINARY_CLOUD_NAME: process.env.CLOUDINARY_CLOUD_NAME,
+  CLOUDINARY_API_KEY: process.env.CLOUDINARY_API_KEY,
+  CLOUDINARY_API_SECRET: process.env.CLOUDINARY_API_SECRET,
+};
+
+export default config;
